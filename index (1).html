@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>آریا نیک‌بخت | توسعه‌دهنده و علاقه‌مند به یادگیری ماشین</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- نوار بالای موبایل -->
+  <header class="mobile-bar">
+    <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <span class="mobile-logo mono" dir="ltr">dev.resume</span>
+    <span class="status-dot" aria-hidden="true"></span>
+  </header>
+
+  <!-- سایدبار: مثل پنل Explorer در ویجی‌کد -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-top">
+      <div class="win-dots" aria-hidden="true"><span class="d-red"></span><span class="d-yellow"></span><span class="d-green"></span></div>
+      <span class="mono sidebar-top-label" dir="ltr">explorer</span>
+    </div>
+
+    <div class="profile">
+      <div class="avatar mono" aria-hidden="true" dir="ltr">AN</div>
+      <h1 class="profile-name">آریا نیک‌بخت</h1>
+      <p class="profile-role mono" dir="ltr">// Self-taught Developer &amp; ML Learner</p>
+      <div class="status"><span class="status-dot"></span>آماده همکاری</div>
+    </div>
+
+    <nav class="filetree" aria-label="بخش‌های سایت">
+      <p class="filetree-label mono" dir="ltr">— PAGES</p>
+      <ul>
+        <li><a href="#home" class="nav-link active" data-section="home"><span class="icon">🏠</span><span>خانه</span><span class="fname mono" dir="ltr">home.jsx</span></a></li>
+        <li><a href="#about" class="nav-link" data-section="about"><span class="icon">📄</span><span>درباره من</span><span class="fname mono" dir="ltr">about.js</span></a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills"><span class="icon">🧩</span><span>مهارت‌ها</span><span class="fname mono" dir="ltr">skills.json</span></a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects"><span class="icon">📁</span><span>پروژه‌ها</span><span class="fname mono" dir="ltr">projects/</span></a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact"><span class="icon">✉️</span><span>تماس</span><span class="fname mono" dir="ltr">contact.md</span></a></li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+      <a href="https://github.com/aryanikbakht706-afk" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:aryanikbakht0011@gmail.com">Email</a>
+    </div>
+  </aside>
+
+  <div class="overlay" id="overlay"></div>
+
+  <!-- بخش اصلی -->
+  <div class="main">
+
+    <div class="tabbar mono" dir="ltr" role="tablist" aria-label="تب‌های بخش‌ها">
+      <button class="tab active" data-target="home" role="tab" aria-selected="true">home.jsx</button>
+      <button class="tab" data-target="about" role="tab" aria-selected="false">about.js</button>
+      <button class="tab" data-target="skills" role="tab" aria-selected="false">skills.json</button>
+      <button class="tab" data-target="projects" role="tab" aria-selected="false">projects/</button>
+      <button class="tab" data-target="contact" role="tab" aria-selected="false">contact.md</button>
+    </div>
+
+    <div class="editor">
+      <div class="gutter mono" id="gutter" aria-hidden="true"></div>
+
+      <main class="content" id="content">
+
+        <!-- خانه -->
+        <section id="home" class="pane hero">
+          <p class="eyebrow mono" dir="ltr">// resume.init()</p>
+          <h2 class="hero-name">سلام، من <span class="highlight">آریا نیک‌بخت</span> هستم</h2>
+          <p class="hero-role">یک <span id="typed" class="mono accent-mint" dir="ltr"></span><span class="cursor" aria-hidden="true"></span></p>
+          <p class="hero-desc">
+            برنامه‌نویسی رو با پایتون شروع کردم و بعد وارد دنیای سخت‌افزار و آردوینو شدم.
+            الان تمرکزم روی یادگیری ماشین (Machine Learning) و طراحی وبه؛ دوست دارم چیزهایی بسازم
+            که هم منطق پشتشون درست باشه، هم تجربه‌ی کاربری خوبی داشته باشن.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">مشاهده پروژه‌ها</a>
+            <a href="resume.pdf" class="btn btn-ghost" download>دانلود رزومه</a>
+          </div>
+        </section>
+
+        <!-- درباره من -->
+        <section id="about" class="pane">
+          <p class="eyebrow mono" dir="ltr">// about.js</p>
+          <h2 class="section-title">درباره من</h2>
+          <p class="body-text">
+            ۱۷ سالمه و ساکن یاسوجم. حدود یک ساله که دارم جدی برنامه‌نویسی یاد می‌گیرم. مسیرم رو با پایتون شروع کردم،
+            بعد سراغ آردوینو رفتم تا با پروژه‌های سخت‌افزاری و embedded هم آشنا بشم. الان دارم همزمان
+            یادگیری ماشین (Machine Learning) و طراحی وب رو دنبال می‌کنم؛ هدفم اینه که هم منطق و ریاضیات
+            پشت هوش مصنوعی رو بفهمم، هم بتونم چیزی که یاد می‌گیرم رو توی یه پروژه‌ی واقعی و قابل‌نمایش پیاده کنم.
+          </p>
+          <div class="stat-grid">
+            <div class="stat-card"><span class="stat-num mono">۱۷</span><span class="stat-label">سالمه</span></div>
+            <div class="stat-card"><span class="stat-num mono">+۱</span><span class="stat-label">سال تجربه عملی</span></div>
+            <div class="stat-card"><span class="stat-num mono">۴</span><span class="stat-label">حوزه یادگرفته‌شده</span></div>
+          </div>
+        </section>
+
+        <!-- مهارت‌ها -->
+        <section id="skills" class="pane">
+          <p class="eyebrow mono" dir="ltr">// skills.json</p>
+          <h2 class="section-title">مهارت‌ها</h2>
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h3 class="mono group-key" dir="ltr">"frontend":</h3>
+              <div class="chips">
+                <span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">React</span><span class="chip">Tailwind</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3 class="mono group-key" dir="ltr">"python-libs":</h3>
+              <div class="chips">
+                <span class="chip">Python</span><span class="chip">Pygame</span><span class="chip">Streamlit</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3 class="mono group-key" dir="ltr">"hardware":</h3>
+              <div class="chips">
+                <span class="chip">Arduino</span><span class="chip">C++</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3 class="mono group-key" dir="ltr">"tools":</h3>
+              <div class="chips">
+                <span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">VS Code</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- پروژه‌ها -->
+        <section id="projects" class="pane">
+          <p class="eyebrow mono" dir="ltr">// projects/</p>
+          <h2 class="section-title">پروژه‌ها</h2>
+          <div class="projects-grid">
+
+            <article class="project-card">
+              <div class="project-head">
+                <span class="mono file-icon" dir="ltr">01</span>
+                <h3>بازی با Pygame</h3>
+              </div>
+              <p>یک بازی دوبعدی ساختم با کتابخونه‌ی Pygame؛ از منطق حرکت و برخورد گرفته تا صفحه‌ی امتیاز و کنترل کاراکتر، همه رو خودم پیاده‌سازی کردم.</p>
+              <div class="tags mono" dir="ltr">
+                <span>Python</span><span>Pygame</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/aryanikbakht706-afk/ARYA-Cjemam" target="_blank" rel="noopener">کد منبع ↗</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-head">
+                <span class="mono file-icon" dir="ltr">02</span>
+                <h3>اپلیکیشن با Streamlit</h3>
+              </div>
+              <p>یک اپلیکیشن تحت وب ساختم با کتابخونه‌ی Streamlit که داده‌ها رو به‌صورت تعاملی نمایش می‌ده، بدون نیاز به نوشتن HTML یا CSS جداگانه.</p>
+              <div class="tags mono" dir="ltr">
+                <span>Python</span><span>Streamlit</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/aryanikbakht706-afk/ARYA-Cjemam" target="_blank" rel="noopener">کد منبع ↗</a>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- تماس -->
+        <section id="contact" class="pane">
+          <p class="eyebrow mono" dir="ltr">// contact.md</p>
+          <h2 class="section-title">تماس با من</h2>
+          <p class="body-text">پیام بگذارید، یا مستقیم از راه‌های زیر در ارتباط باشید.</p>
+
+          <div class="contact-wrap">
+            <form class="contact-form" id="contactForm" novalidate>
+              <label for="name">نام</label>
+              <input type="text" id="name" name="name" required autocomplete="name">
+
+              <label for="email">ایمیل</label>
+              <input type="email" id="email" name="email" required autocomplete="email">
+
+              <label for="message">پیام</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+
+              <button type="submit" class="btn btn-primary">ارسال پیام</button>
+              <p class="form-note mono" id="formNote" dir="ltr" role="status" aria-live="polite"></p>
+            </form>
+
+            <div class="contact-info">
+              <p class="mono" dir="ltr">$ contact --info</p>
+              <ul>
+                <li><span>ایمیل:</span> <a href="mailto:aryanikbakht0011@gmail.com" dir="ltr">aryanikbakht0011@gmail.com</a></li>
+                <li><span>مکان:</span> یاسوج، ایران</li>
+                <li><span>گیت‌هاب:</span> <a href="https://github.com/aryanikbakht706-afk" target="_blank" rel="noopener" dir="ltr">github.com/aryanikbakht706-afk</a></li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+    <div class="statusbar mono" dir="ltr">
+      <span id="clock">00:00:00</span>
+      <span class="sep">·</span>
+      <span>UTF-8</span>
+      <span class="sep">·</span>
+      <span>fa-IR</span>
+      <span class="status-right">Built with HTML · CSS · JS</span>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
